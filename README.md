@@ -1,4 +1,8 @@
 # Star Trek Fleet Command - Community Mod
+2612 V1.0
+- 인커전시 banks 기지이전 지원
+- 배터미니에서 대상행성이름 삭제 지원
+
 2611 V1.3
 - 모니터 배율에 따른 배터 창 오류수정
 - 배터 미니모드 완전 개방
