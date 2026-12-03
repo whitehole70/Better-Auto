@@ -1,4 +1,7 @@
 # Star Trek Fleet Command - Community Mod
+2612 V1.21
+- 방어막 탐지 수정
+
 2612 V1.2
 - 커뮤니티 패치 오류 수정
 - 배터설치 기능 추가
