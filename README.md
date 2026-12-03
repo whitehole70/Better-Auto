@@ -1,6 +1,7 @@
 # Star Trek Fleet Command - Community Mod
 2612 V1.2
 - 커뮤니티 패치 오류 수정
+- 배터설치 기능 추가
 
 2612 V1.1
 - 수리 지연시 배터 오류 수정
