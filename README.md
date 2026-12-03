@@ -1,4 +1,7 @@
 # Star Trek Fleet Command - Community Mod
+2612 V1.1
+- 함선 수리 진행 오류수정
+
 2612 V1.0
 - 인커전시 banks 기지이전 지원
 - 배터미니에서 대상행성이름 삭제 지원
