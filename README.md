@@ -1,4 +1,7 @@
 # Star Trek Fleet Command - Community Mod
+2612 V1.32
+- 스텟털기 방식 수정 맟 안정화
+
 2612 V1.3
 - 인커전시 banks 기지이전 안정화 개선
 - 인커전 이벤트 아이콘 실시간 감지
