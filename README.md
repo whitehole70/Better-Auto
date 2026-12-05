@@ -1,4 +1,7 @@
 # Star Trek Fleet Command - Community Mod
+2612 V1.34
+- 스텟털기 화면줌 기능 수정
+
 2612 V1.33
 - STFC 서버 게임 자체 동기화 오류 팝업 수정
 
