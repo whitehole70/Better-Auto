@@ -1,4 +1,9 @@
 # Star Trek Fleet Command - Community Mod
+2612 V1.3
+- 배포 용량 경량화 (x86 삭제)
+- 즉각 정지(STOP) 응답 개선
+- 키르샤라 연속 사냥 선택 추가
+
 2612 V1.21
 - 방어막 탐지 수정
 
