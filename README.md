@@ -1,4 +1,7 @@
 # Star Trek Fleet Command - Community Mod
+2612 V1.35
+- 스텟털기 후 적기지 방어막 확인 후 스텟털기 중지 반영
+
 2612 V1.34
 - 스텟털기 화면줌 기능 수정
 
