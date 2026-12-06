@@ -1,4 +1,7 @@
 # Star Trek Fleet Command - Community Mod
+2612 V1.36
+- 00분00초 함선 서버 오류시 리셋 반영
+
 2612 V1.35
 - 스텟털기 후 적기지 방어막 확인 후 스텟털기 중지 반영
 
