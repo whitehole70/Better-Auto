@@ -1,4 +1,7 @@
 # Star Trek Fleet Command - Community Mod
+2612 V1.38
+- 즐겨찾기에서 ploaron행성계명 입력오류 수정
+
 2612 V1.37
 - 즐겨찾기 행성지명 첫시도 입력 실패 수정
 - 함대 중복시 팝업 인식 수정
