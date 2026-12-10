@@ -1,4 +1,7 @@
 # Star Trek Fleet Command - Community Mod
+2612 V1.4
+- 커뮤니티패치 버전 업데이트 mod-1.1.10.1
+
 2612 V1.39
 - 표준해상도 모드 ON 시 게임 창 자동 맞춤 및 UI 스케일 1.0000 동기화
 
