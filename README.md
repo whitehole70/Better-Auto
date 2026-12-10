@@ -1,4 +1,7 @@
 # Star Trek Fleet Command - Community Mod
+2612 V1.39
+- 표준해상도 모드 ON 시 게임 창 자동 맞춤 및 UI 스케일 1.0000 동기화
+
 2612 V1.38
 - 즐겨찾기에서 ploaron행성계명 입력오류 수정
 
