@@ -1,4 +1,7 @@
 # Star Trek Fleet Command - Community Mod
+2612 V1.71
+- 배터 오류 유형 분석하여 배터 및 게임 재시작 적용
+  
 2612 V1.7
 - 배터 자동 업데이트 지원
 - 
