@@ -1,4 +1,7 @@
 # Star Trek Fleet Command - Community Mod
+2612 V1.7
+- 배터 자동 업데이트 지원
+- 
 2612 V1.62
 - 크레님 함대 오루 수정(게임서버 동기화 수정)
 
