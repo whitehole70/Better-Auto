@@ -1,4 +1,4 @@
 SYNO_BASE_URL: https://chs7074.synology.me
 SYNO_PATH_STD: /배터/배터질때까지/배터질때까지_2612_v1.62.zip
-SYNO_PATH_UI: /배터/배터질때까지/배터질때까지_2701_v1.4.zip
+SYNO_PATH_UI: /배터/배터질때까지/배터질때까지_2612_v1.62_디자인테스트.zip
 SYNO_PATH_AI: /배터/배터질때까지/배터질때까지_AI_2701_v1.0.zip
