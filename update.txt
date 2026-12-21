@@ -1,3 +1,4 @@
-UPDATE_URL_STD: https://chs7074.synology.me/배터/배터질때까지_2612_v1.62.zip
-UPDATE_URL_UI: https://chs7074.synology.me/배터/배터질때까지_2701_v1.4.zip
-UPDATE_URL_AI: https://chs7074.synology.me/배터r/배터질때까지_AI_2701_v1.0.zip
+SYNO_BASE_URL: https://chs7074.synology.me
+SYNO_PATH_STD: /배터/배터질때까지_2612_v1.62.zip
+SYNO_PATH_UI: /배터/배터질때까지_2701_v1.4.zip
+SYNO_PATH_AI: /배터/배터질때까지_AI_2701_v1.0.zip
