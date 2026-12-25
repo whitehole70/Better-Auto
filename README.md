@@ -1,4 +1,7 @@
 # Star Trek Fleet Command - Community Mod
+2612 V1.73
+- 배틀뷰 미 작동 오류 수정
+
 2612 V1.72
 - 점령전 중 보호막 미실행 보완
 - 정지 및 이벤트 복귀 시 무진행 타이머 오판 방지
