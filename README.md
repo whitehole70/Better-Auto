@@ -1,4 +1,7 @@
 # Star Trek Fleet Command - Community Mod
+2612 V2.2
+- 스테털기 화면 확대 오류 수정
+
 2612 V2.1
 - 배터 실행 시 점령전과 인커전 자동체크시 참여 수정
 
