@@ -1,4 +1,7 @@
 # Star Trek Fleet Command - Community Mod
+2612 V2.1
+- 배터 실행 시 점령전과 인커전 자동체크시 참여 수정
+
 2612 V2.0
 - 배커뮤니티 패치 V2.0 반영
 - 게임 UI 변경 (인터페이스 1.0 적용)
