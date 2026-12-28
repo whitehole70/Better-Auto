@@ -1,4 +1,8 @@
 # Star Trek Fleet Command - Community Mod
+2701 V1.0
+- 함선장교 추천 도입
+- 거리우선과 속도우선(거리램덤) 보완 수정
+
 2612 V2.2
 - 스테털기 화면 확대 오류 수정
 
