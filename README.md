@@ -1,4 +1,7 @@
 # Star Trek Fleet Command - Community Mod
+2701 V1.2
+- 워프 중 '00초' 고정 F9 자동 리셋 반영
+
 2701 V1.1
 - 거리우선과 속도우선 부분수정
 
