@@ -1,4 +1,7 @@
 # Star Trek Fleet Command - Community Mod
+2701 V1.3
+- 재기동 창 복원 및 채굴 프리징 타이머 초기화
+
 2701 V1.2
 - 워프 중 '00초' 고정 F9 자동 리셋 반영
 
