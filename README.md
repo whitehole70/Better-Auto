@@ -1,4 +1,7 @@
 # Star Trek Fleet Command - Community Mod
+2701 V2.1
+- 인커전 보완 수정
+
 2701 V2.0
 - 커뮤니티패치 2.0.2 버전업
 - 장교추천 항목중 선택 삭제 오류 수정
